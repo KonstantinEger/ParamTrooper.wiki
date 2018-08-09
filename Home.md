@@ -1,6 +1,4 @@
 # Getting Started
-_NOT REALEASED ON NPM YET_<br>
-_Copy the index.js file in the dist folder and require that_
 ### 1. Install via npm
 ````bash
 $ npm install paramtrooper
