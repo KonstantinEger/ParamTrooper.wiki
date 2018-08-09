@@ -11,7 +11,7 @@ With requiring ParamTrooper you get a function you can call. Passed to that func
 the starting point of your flags. If the starting point is 2: `node cli.js *here* --version`.
 A flag-object requires 3 properties and has 1 semi-optional one. These properties are:
 
-````typescript
+````ts
 {
   /**
    * A string or an array of strings. When the command contains this flag, the callback is called.
